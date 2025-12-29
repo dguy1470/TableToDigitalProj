@@ -1,0 +1,354 @@
+{
+
+    "Beast": {
+        "stats": 
+        {
+            "HP": 340,
+            "Mana": 300,
+            "AttackDamage": 22,
+            "MagicDamage": 22,
+            "Defense": 16,
+            "MagicResist": 16,
+            "MoveSpeed": 110,
+            "HealthRegen": 135,
+            "ManaRegen": 120,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 3,
+            "FlatPenetration": 3,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 105,
+            "LifeSteal": 5,
+            "Tenacity": 0,
+            "AttackSpeed": 0.7,
+            "Enchantment": 0
+        }
+    },
+
+    "Budgie": {
+        "stats": 
+        {
+            "HP": 340,
+            "Mana": 290,
+            "AttackDamage": 21,
+            "MagicDamage": 17,
+            "Defense": 18,
+            "MagicResist": 18,
+            "MoveSpeed": 112,
+            "HealthRegen": 125,
+            "ManaRegen": 125,
+
+            "CooldownReduction": 0,
+            "Crit": 1,
+            "FlatGouge": 1,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 110,
+            "LifeSteal": 1,
+            "Tenacity": 0,
+            "AttackSpeed": 0.75,
+            "Enchantment": 2
+        }
+    },
+
+    "Bunny": {
+        "stats": 
+        { 
+            "HP": 320,
+            "Mana": 325,
+            "AttackDamage": 15,
+            "MagicDamage": 27,
+            "Defense": 14,
+            "MagicResist": 16,
+            "MoveSpeed": 114,
+            "HealthRegen": 125,
+            "ManaRegen": 135,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 10,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 105,
+            "LifeSteal": 0,
+            "Tenacity": 0,
+            "AttackSpeed": 0.65,
+            "Enchantment": 2
+        }
+    },   
+
+    "Draconic": {
+        "stats": 
+        { 
+            "HP": 350,
+            "Mana": 305,
+            "AttackDamage": 20,
+            "MagicDamage": 25,
+            "Defense": 20,
+            "MagicResist": 22,
+            "MoveSpeed": 105,
+            "HealthRegen": 120,
+            "ManaRegen": 115,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 5,
+            "PercentPenetration": 5,
+            "Stamina": 100,
+            "LifeSteal": 0,
+            "Tenacity": 2,
+            "AttackSpeed": 0.65,
+            "Enchantment": 2
+        }
+    },
+
+    "Dwarf": {
+        "stats": 
+        { 
+            "HP": 395,
+            "Mana": 275,
+            "AttackDamage": 23,
+            "MagicDamage": 17,
+            "Defense": 27,
+            "MagicResist": 23,
+            "MoveSpeed": 100,
+            "HealthRegen": 130,
+            "ManaRegen": 110,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 3,
+            "Stamina": 0,
+            "LifeSteal": 0,
+            "Tenacity": 5,
+            "AttackSpeed": 0.6,
+            "Enchantment": 2
+        }
+    },    
+
+    "Elf": {
+        "stats": 
+        { 
+            "HP": 350,
+            "Mana": 345,
+            "AttackDamage": 15,
+            "MagicDamage": 30,
+            "Defense": 16,
+            "MagicResist": 25,
+            "MoveSpeed": 105,
+            "HealthRegen": 110,
+            "ManaRegen": 130,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 3,
+            "Stamina": 100,
+            "LifeSteal": 0,
+            "Tenacity": 0,
+            "AttackSpeed": 0.7,
+            "Enchantment": 4
+        }
+    },    
+
+    "Fae": {
+        "stats": 
+        { 
+            "HP": 310,
+            "Mana": 300,
+            "AttackDamage": 12,
+            "MagicDamage": 23,
+            "Defense": 11,
+            "MagicResist": 14,
+            "MoveSpeed": 105,
+            "HealthRegen": 100,
+            "ManaRegen": 200,
+    
+            "CooldownReduction": 10,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 95,
+            "LifeSteal": 0,
+            "Tenacity": 0,
+            "AttackSpeed": 0.65,
+            "Enchantment": 10
+        }
+    },
+
+    "Giant": {
+        "stats": 
+        { 
+            "HP": 415,
+            "Mana": 285,
+            "AttackDamage": 20,
+            "MagicDamage": 13,
+            "Defense": 30,
+            "MagicResist": 30,
+            "MoveSpeed": 95,
+            "HealthRegen": 150,
+            "ManaRegen": 120,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 90,
+            "LifeSteal": 0,
+            "Tenacity": 10,
+            "AttackSpeed": 0.5,
+            "Enchantment": 0
+        }
+    },
+
+    "Goblin":{
+       "stats": 
+        { 
+            "HP": 315,
+            "Mana": 250,
+            "AttackDamage": 23,
+            "MagicDamage": 12,
+            "Defense": 15,
+            "MagicResist": 11,
+            "MoveSpeed": 120,
+            "HealthRegen": 145,
+            "ManaRegen": 100,
+
+            "CooldownReduction": 0,
+            "Crit": 4,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 105,
+            "LifeSteal": 3,
+            "Tenacity": 0,
+            "AttackSpeed": 0.8,
+            "Enchantment": 0
+        }
+    },
+
+    "Horned": {
+        "stats": 
+        { 
+            "HP": 375,
+            "Mana": 270,
+            "AttackDamage": 25,
+            "MagicDamage": 15,
+            "Defense": 25,
+            "MagicResist": 20,
+            "MoveSpeed": 103,
+            "HealthRegen": 150,
+            "ManaRegen": 125,
+
+            "CooldownReduction": 0,
+            "Crit": 0,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 105,
+            "LifeSteal": 0,
+            "Tenacity": 5,
+            "AttackSpeed": 0.6,
+            "Enchantment": 0
+        }
+    },
+
+    "Human": {
+        "stats": 
+        { 
+            "HP": 345,
+            "Mana": 295,
+            "AttackDamage": 20,
+            "MagicDamage": 18,
+            "Defense": 18,
+            "MagicResist": 18,
+            "MoveSpeed": 108,
+            "HealthRegen": 125,
+            "ManaRegen": 130,
+
+            "CooldownReduction": 2,
+            "Crit": 2,
+            "FlatGouge": 2,
+            "FlatPenetration": 2,
+            "PercentGouge": 1,
+            "PercentPenetration": 1,
+            "Stamina": 100,
+            "LifeSteal": 2,
+            "Tenacity": 2,
+            "AttackSpeed": 0.7,
+            "Enchantment": 0
+      }
+    },
+
+    "Myst": {
+        "stats": 
+        { 
+            "HP": 330,
+            "Mana": 300,
+            "AttackDamage": 26,
+            "MagicDamage": 18,
+            "Defense": 15,
+            "MagicResist": 14,
+            "MoveSpeed": 115,
+            "HealthRegen": 115,
+            "ManaRegen": 135,
+
+            "CooldownReduction": 0,
+            "Crit": 10,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 100,
+            "LifeSteal": 1,
+            "Tenacity": 0,
+            "AttackSpeed": 0.75,
+            "Enchantment": 0.0
+        }
+    },
+
+    "Tanuki": {
+        "stats": 
+        { 
+            "HP": 315,
+            "Mana": 315,
+            "AttackDamage": 17,
+            "MagicDamage": 23,
+            "Defense": 12,
+            "MagicResist": 12,
+            "MoveSpeed": 112,
+            "HealthRegen": 115,
+            "ManaRegen": 150,
+
+            "CooldownReduction": 0,
+            "Crit": 10,
+            "FlatGouge": 0,
+            "FlatPenetration": 0,
+            "PercentGouge": 0,
+            "PercentPenetration": 0,
+            "Stamina": 100,
+            "LifeSteal": 0,
+            "Tenacity": 0,
+            "AttackSpeed": 0.85,
+            "Enchantment": 5
+        }
+    }
+}
+
